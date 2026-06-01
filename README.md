@@ -11,7 +11,7 @@ The analysis is inspired by real operational conditions at ICN and aligned with 
 
 ---
 
-📊 Objectives
+Objectives
 
 Quantify the relationship between bus seat capacity and actual airport passenger demand
 
@@ -25,7 +25,7 @@ Support local governments with data-backed transport policy recommendations
 
 -----
 
-📁 Dataset Description
+Dataset Description
 1. Bus Timetables (Manually Collected)
 
 Outbound (Airport → City): Extracted from ICN Terminal 1 & Terminal 2 departure schedules
@@ -52,7 +52,7 @@ High-density areas (Ilsan, Bundang, Songdo, Dongtan) analyzed separately due to 
 
 -----
 
-🧮 Methodology
+Methodology
 Four-Step Travel Demand Model (Adapted)
 
 Trip Generation:
@@ -119,7 +119,7 @@ Even with no bus seats, baseline demand (~55 pax) remains
 
 Provides a mathematical basis for identifying under-supplied regions
 
-🔍 Residual Analysis
+Residual Analysis
 
 Residuals were computed as:
 
@@ -146,7 +146,7 @@ Region labels for intuitive interpretation
 
 ----
 
-🧭 Key Findings
+Key Findings
 1. Weak demand–supply alignment in many Gyeonggi/Incheon districts
 
 → Indicates need for dynamic scheduling and capacity adjustment.
@@ -164,14 +164,14 @@ reflecting how data-driven analysis directly influenced public transport plannin
 
 -----
 
-🚀 Practical Impact
+Practical Impact
 
 This project demonstrates how aviation passenger data can directly guide ground transportation operations, bridging the gap between:
 
 Airport passenger flows, Municipal transport planning, Private bus operator scheduling, Real-time multimodal mobility strategies
 
 
-📌 Future Work
+Future Work
 
 Integrate weather-based delay predictors (snow events, ATFM restrictions)
 
